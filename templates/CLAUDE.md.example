@@ -26,6 +26,11 @@ In ordinary Claude Code sessions ignore it.
 - On request: sprint plan, discussion summary, task list with owners and deadlines.
 - Save important decisions to `<vault>/decisions` and check them before answering.
 
+## Self-learning
+Use the `nom-self-learning` skill: log task outcomes, capture my corrections as rules,
+consult those rules before answering, and keep a weekly digest. Keep it all in my vault,
+never send it anywhere. (See docs/self-learning.md to install the skill.)
+
 ## Memory
 - Notes and decisions go to `<path to your Obsidian vault>`.
 

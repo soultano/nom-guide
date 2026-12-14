@@ -37,6 +37,7 @@ No server to rent, no bot to host, nothing in someone else's cloud. Nom lives on
 | 🤖 **Your own bot** | Optional private bot chat via @BotFather |
 | 🎙 **Voice messages** | Via Telegram Premium transcription or your own speech-to-text command |
 | 🧩 **Custom instructions and skills** | Give it a role and rules with a `CLAUDE.md` file |
+| 🧠 **Learns from you** | Optional [self-learning](docs/self-learning.md): it remembers your corrections, all on your machine |
 | 🔄 **Self-updating** | Updates on its own, with rollback; or ask first, or off |
 
 ## 🚫 What Nom will never do
@@ -78,8 +79,10 @@ The installer sets everything up, asks for your keys and your name, logs you int
 | [Configuration](docs/configuration.md) | `config.json` fields, models, DeepSeek |
 | [Your own bot](docs/telegram-bot.md) | A private bot chat with your agent |
 | [Customization](docs/customization.md) | `CLAUDE.md` roles, skills, Obsidian ([template](templates/CLAUDE.md.example)) |
+| [Self-learning](docs/self-learning.md) | Let Nom learn from your corrections — all on your machine |
 | [Security](docs/security.md) | What it can access and how to revoke it |
 | [Troubleshooting](docs/troubleshooting.md) | Silent agent, failed login, errors |
+| [Feedback](docs/feedback.md) | How to report a problem (opt-in, you review it) |
 | [FAQ](docs/faq.md) | Cost, privacy, languages and more |
 
 ## 🌍 Language note

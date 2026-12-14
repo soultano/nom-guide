@@ -29,6 +29,8 @@ Find a chat id: `n1 find "Chat name"`.
 
 Claude Code skills in `~/.claude/skills/<skill-name>/SKILL.md` are available to Nom too. Keep your own skills in your own folders; shared N1 skills (`n1-*`) are managed by updates.
 
+Ready-made: the **[self-learning skill](self-learning.md)** makes Nom remember your corrections and improve over time, all on your machine.
+
 ## 3. Obsidian as long-term memory
 
 Add your vault to `vaults` in [config](configuration.md). Then ask:
