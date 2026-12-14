@@ -15,6 +15,8 @@
 
 ---
 
+<p align="center"><img src="assets/demo.gif" alt="Demo: you write &quot;Nom, find flights&quot;, the agent reacts 👀 and replies with results" width="640"></p>
+
 You type in any Telegram chat:
 
 > **Nom, find me flights to Dubai next Friday under $400**
