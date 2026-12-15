@@ -28,8 +28,8 @@ In ordinary Claude Code sessions ignore it.
 
 ## Self-learning
 Use the `nom-self-learning` skill: log task outcomes, capture my corrections as rules,
-consult those rules before answering, and keep a weekly digest. Keep it all in my vault,
-never send it anywhere. (See docs/self-learning.md to install the skill.)
+consult those rules before answering, and keep a weekly digest. Keep it all in my vault;
+don't upload or forward the notes. (See docs/self-learning.md to install the skill.)
 
 ## Memory
 - Notes and decisions go to `<path to your Obsidian vault>`.

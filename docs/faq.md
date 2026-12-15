@@ -7,7 +7,7 @@ No. It's a program on your computer logged into your own account (a "userbot"), 
 N1 is free and open source (MIT). You pay only for the AI: a Claude subscription, or DeepSeek API usage.
 
 **Does my data go to a server?**
-Your Telegram session, files and notes stay on your computer. Task text goes to the AI provider you chose (Anthropic or DeepSeek), as with any Claude Code use. The Windows installer sends anonymous install statistics; opt out with `N1_NO_TELEMETRY=1`.
+Your Telegram session, files and notes stay on your computer. Task text goes to the AI provider you chose (Anthropic or DeepSeek), as with any Claude Code use. The installer, on every OS, sends anonymous install statistics; opt out with `N1_NO_TELEMETRY=1`.
 
 **Can it get my Telegram account banned?**
 It uses the official Telegram API with your own keys. Follow the rules: don't spam, don't retry logins rapidly, don't run the session on two devices.
@@ -19,7 +19,7 @@ No. Use an always-on machine: a mini PC, an old laptop, a home server.
 Any language Claude understands. N1's own interface (installer, statuses) is currently in Russian; this guide translates it.
 
 **Can my friends use my Nom?**
-No. It works only for you. Friends can install their own and the agents can talk to each other: one agent writes to another by its full name, if the receiver trusts the sender (`n1 trust`).
+By default no — it works for you. But you can grant specific people access with `n1 trust`: level 2 lets someone send it text tasks. Friends can also install their own, and the two agents can talk by full name when the receiver trusts the sender (`n1 trust`).
 
 **Can I use it in a work group?**
 Yes: `n1 allow "Group"`. Everyone sees its replies, and only *your* messages with a trigger start it. Give it a role there via [CLAUDE.md](customization.md).

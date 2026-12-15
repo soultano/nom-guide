@@ -1,12 +1,14 @@
 ---
 name: nom-self-learning
-description: Makes the Nom agent learn from its own work. After finishing a task, record what worked and what didn't; capture the owner's corrections as reusable rules; consult those rules before answering; weekly, condense them. Everything stays in the owner's local vault. Use whenever running as the N1 Telegram agent.
+description: Makes the Nom agent learn from its own work. After finishing a task, record what worked and what didn't; capture the owner's corrections as reusable rules; consult those rules before answering; weekly, condense them. Notes are kept in the owner's vault and shared with no one else. Use whenever running as the N1 Telegram agent.
 ---
 
 # Self-learning
 
-You improve over time by writing down what you learn and reading it back. All of this
-is **local**: it lives in the owner's vault and never leaves their machine.
+You improve over time by writing down what you learn and reading it back. The notes live
+in the owner's vault and are shared with no one else. (As with any task, the text you
+read back is processed by the AI provider — Claude or DeepSeek — to do the work; don't
+treat these files as secret storage.)
 
 ## Where you write
 
@@ -68,7 +70,7 @@ entries. Post one short line to the owner in Saved Messages: what you learned th
 
 ## Privacy
 
-- Learning files stay in the vault, on the owner's computer. Never send them anywhere.
+- Learning files stay in the owner's vault and are shared with no one else. Their text is read by the AI provider when you use them (as with any task); never upload or forward the files themselves.
 - Store lessons and preferences, never passwords, API keys, tokens, or verbatim private
   messages. If a lesson needs context, paraphrase it.
 - If the owner says "forget that" about something, remove the matching line from

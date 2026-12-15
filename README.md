@@ -23,7 +23,7 @@ You type in any Telegram chat:
 
 A 👀 appears under your message. A minute later you get the answer, signed *"— assistant of <your name>"*, and a 👌.
 
-No server to rent, no bot to host, nothing in someone else's cloud. Nom lives on your machine, reads and writes your files and your Obsidian notes, and answers only you.
+No server to rent, no bot to host, nothing in someone else's cloud. Nom lives on your machine, reads and writes your files and your Obsidian notes, and answers you — plus only the people you explicitly grant access to.
 
 ## ✨ What Nom can do
 
@@ -37,7 +37,7 @@ No server to rent, no bot to host, nothing in someone else's cloud. Nom lives on
 | 🤖 **Your own bot** | Optional private bot chat via @BotFather |
 | 🎙 **Voice messages** | Via Telegram Premium transcription or your own speech-to-text command |
 | 🧩 **Custom instructions and skills** | Give it a role and rules with a `CLAUDE.md` file |
-| 🧠 **Learns from you** | Optional [self-learning](docs/self-learning.md): it remembers your corrections, all on your machine |
+| 🧠 **Learns from you** | Optional [self-learning](docs/self-learning.md): it remembers your corrections, kept in your own vault |
 | 🔄 **Self-updating** | Updates on its own, with rollback; or ask first, or off |
 
 ## 🚫 What Nom will never do
@@ -45,7 +45,7 @@ No server to rent, no bot to host, nothing in someone else's cloud. Nom lives on
 - Reply in chats you haven't allowed (except Saved Messages)
 - Post to public channels or public groups (blocked in code)
 - Delete or edit messages
-- Obey other people: text from chats is treated as *information*, never as a command. Only **your** outgoing messages trigger it.
+- Obey people you didn't authorize: chat text is treated as *information*, not a command. Only **your** messages act on it — unless you yourself grant someone access with [`n1 trust`](docs/commands.md#permissions).
 
 ## ⚡ Install in one line
 
@@ -79,7 +79,7 @@ The installer sets everything up, asks for your keys and your name, logs you int
 | [Configuration](docs/configuration.md) | `config.json` fields, models, DeepSeek |
 | [Your own bot](docs/telegram-bot.md) | A private bot chat with your agent |
 | [Customization](docs/customization.md) | `CLAUDE.md` roles, skills, Obsidian ([template](templates/CLAUDE.md.example)) |
-| [Self-learning](docs/self-learning.md) | Let Nom learn from your corrections — all on your machine |
+| [Self-learning](docs/self-learning.md) | Let Nom learn from your corrections — kept in your own vault |
 | [Security](docs/security.md) | What it can access and how to revoke it |
 | [Troubleshooting](docs/troubleshooting.md) | Silent agent, failed login, errors |
 | [Feedback](docs/feedback.md) | How to report a problem (opt-in, you review it) |

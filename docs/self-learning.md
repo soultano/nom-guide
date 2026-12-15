@@ -1,8 +1,10 @@
 # Self-learning
 
 Nom can get better the more you use it: it writes down what worked, remembers your
-corrections, and checks those notes before answering. **All of it stays on your
-computer**, in your Obsidian vault. Nothing is sent anywhere.
+corrections, and checks those notes before answering. The notes live **in your own
+Obsidian vault** and are shared with no one else. (As with every task, the text Nom
+actually works on is read by your AI provider — Claude or DeepSeek — to do the job; the
+notes are not uploaded or sent anywhere beyond that.)
 
 ## What it does
 
@@ -53,7 +55,7 @@ behind your back.
 
 ## Privacy
 
-- Learning notes never leave your machine.
+- Learning notes stay in your vault and are never shared with third parties. Like any task, their text is read by your AI provider (Claude/DeepSeek) when Nom uses them — nothing goes beyond that.
 - Nom stores lessons and preferences, never passwords, keys, or verbatim private
   messages.
 - Say "forget that" and it removes the matching rule.

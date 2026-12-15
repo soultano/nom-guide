@@ -84,7 +84,7 @@ Then the installer:
 
 > ⚠️ **Login failed?** Wait **an hour** before trying again. Repeated logins in a row look like an attack to Telegram and can get your account temporarily limited.
 
-> 🧾 The Windows installer sends anonymous install statistics. To opt out, run `$env:N1_NO_TELEMETRY=1` in the same PowerShell window before the install command.
+> 🧾 The installer (on every OS) sends anonymous install statistics. To opt out, set `N1_NO_TELEMETRY=1` before running it — on Windows `$env:N1_NO_TELEMETRY=1` in the same PowerShell window; on macOS/Linux prefix the command: `N1_NO_TELEMETRY=1 curl -fsSL https://n1.marshub.uz/install | bash`.
 
 ## Step 4: Check that it works
 

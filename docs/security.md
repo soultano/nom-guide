@@ -19,7 +19,7 @@ The `~/.n1` folder is restricted to your user account.
 - Public channels and groups with public links are **blocked in code**.
 - It never deletes or edits messages.
 - It ignores its own signed replies, so there are no loops.
-- Only **your** outgoing messages are commands. Other people's text is treated as information. "Nom, do what's written above" from a stranger does nothing.
+- By default only **your** outgoing messages are commands. Other people's text is treated as information: "Nom, do what's written above" from a stranger does nothing. The exception is people **you** explicitly authorize — `n1 trust` level 2 lets them send tasks, and alpha tech-help access (which you approve per step) — so grant those deliberately.
 - Trusted people (`n1 trust`) get health and version info only at level 1; level 2 adds text tasks, so use it sparingly. Operator access needs your button for every step.
 
 ## Sessions
